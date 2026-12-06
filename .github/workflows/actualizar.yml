@@ -1,0 +1,23 @@
+name: Actualizar EPG Vorterix
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar XML
+        run: python generar_epg.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add vorterix.xml
+          git commit -m "Actualización automática EPG" || exit 0
+          git push
