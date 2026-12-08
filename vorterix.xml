@@ -3,38 +3,6 @@
   <channel id="Vorterix.ar">
     <display-name lang="es">Vorterix</display-name>
   </channel>
-  <programme start="20261207000000 -0300" stop="20261207080000 -0300" channel="Vorterix.ar">
-    <title lang="es">Música y Repeticiones Vorterix</title>
-    <desc lang="es">Selección musical y lo mejor de la programación.</desc>
-  </programme>
-  <programme start="20261207080000 -0300" stop="20261207100000 -0300" channel="Vorterix.ar">
-    <title lang="es">No preguntes por Rusia</title>
-    <desc lang="es">Con Mario Pergolini, Nacho Corral, Gabriel Silveira y Dany Jiménez.</desc>
-  </programme>
-  <programme start="20261207100000 -0300" stop="20261207130000 -0300" channel="Vorterix.ar">
-    <title lang="es">Y qué?</title>
-    <desc lang="es">Con Guillermo Aquino.</desc>
-  </programme>
-  <programme start="20261207130000 -0300" stop="20261207150000 -0300" channel="Vorterix.ar">
-    <title lang="es">No se pudo (NSP)</title>
-    <desc lang="es">Con Juan Castro.</desc>
-  </programme>
-  <programme start="20261207150000 -0300" stop="20261207170000 -0300" channel="Vorterix.ar">
-    <title lang="es">Se nota mucho</title>
-    <desc lang="es">Con Seba Varela del Río y Tomás Rebord.</desc>
-  </programme>
-  <programme start="20261207170000 -0300" stop="20261207190000 -0300" channel="Vorterix.ar">
-    <title lang="es">Esto no sucedió</title>
-    <desc lang="es">Con Tomás Pergolini.</desc>
-  </programme>
-  <programme start="20261207190000 -0300" stop="20261207210000 -0300" channel="Vorterix.ar">
-    <title lang="es">Paren la mano</title>
-    <desc lang="es">Con Luquitas Rodríguez y equipo.</desc>
-  </programme>
-  <programme start="20261207210000 -0300" stop="20261208000000 -0300" channel="Vorterix.ar">
-    <title lang="es">Música y Repeticiones Vorterix</title>
-    <desc lang="es">Selección musical y lo mejor de la programación.</desc>
-  </programme>
   <programme start="20261208000000 -0300" stop="20261208080000 -0300" channel="Vorterix.ar">
     <title lang="es">Música y Repeticiones Vorterix</title>
     <desc lang="es">Selección musical y lo mejor de la programación.</desc>
@@ -170,5 +138,37 @@
   <programme start="20261213000000 -0300" stop="20261214000000 -0300" channel="Vorterix.ar">
     <title lang="es">Programación Fin de Semana Vorterix</title>
     <desc lang="es">Música, especiales y repeticiones de la semana.</desc>
+  </programme>
+  <programme start="20261214000000 -0300" stop="20261214080000 -0300" channel="Vorterix.ar">
+    <title lang="es">Música y Repeticiones Vorterix</title>
+    <desc lang="es">Selección musical y lo mejor de la programación.</desc>
+  </programme>
+  <programme start="20261214080000 -0300" stop="20261214100000 -0300" channel="Vorterix.ar">
+    <title lang="es">No preguntes por Rusia</title>
+    <desc lang="es">Con Mario Pergolini, Nacho Corral, Gabriel Silveira y Dany Jiménez.</desc>
+  </programme>
+  <programme start="20261214100000 -0300" stop="20261214130000 -0300" channel="Vorterix.ar">
+    <title lang="es">Y qué?</title>
+    <desc lang="es">Con Guillermo Aquino.</desc>
+  </programme>
+  <programme start="20261214130000 -0300" stop="20261214150000 -0300" channel="Vorterix.ar">
+    <title lang="es">No se pudo (NSP)</title>
+    <desc lang="es">Con Juan Castro.</desc>
+  </programme>
+  <programme start="20261214150000 -0300" stop="20261214170000 -0300" channel="Vorterix.ar">
+    <title lang="es">Se nota mucho</title>
+    <desc lang="es">Con Seba Varela del Río y Tomás Rebord.</desc>
+  </programme>
+  <programme start="20261214170000 -0300" stop="20261214190000 -0300" channel="Vorterix.ar">
+    <title lang="es">Esto no sucedió</title>
+    <desc lang="es">Con Tomás Pergolini.</desc>
+  </programme>
+  <programme start="20261214190000 -0300" stop="20261214210000 -0300" channel="Vorterix.ar">
+    <title lang="es">Paren la mano</title>
+    <desc lang="es">Con Luquitas Rodríguez y equipo.</desc>
+  </programme>
+  <programme start="20261214210000 -0300" stop="20261215000000 -0300" channel="Vorterix.ar">
+    <title lang="es">Música y Repeticiones Vorterix</title>
+    <desc lang="es">Selección musical y lo mejor de la programación.</desc>
   </programme>
 </tv>
