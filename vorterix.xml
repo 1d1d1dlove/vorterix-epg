@@ -3,38 +3,6 @@
   <channel id="Vorterix.ar">
     <display-name lang="es">Vorterix</display-name>
   </channel>
-  <programme start="20261210000000 -0300" stop="20261210080000 -0300" channel="Vorterix.ar">
-    <title lang="es">Música y Repeticiones Vorterix</title>
-    <desc lang="es">Selección musical y lo mejor de la programación.</desc>
-  </programme>
-  <programme start="20261210080000 -0300" stop="20261210100000 -0300" channel="Vorterix.ar">
-    <title lang="es">No preguntes por Rusia</title>
-    <desc lang="es">Con Mario Pergolini, Nacho Corral, Gabriel Silveira y Dany Jiménez.</desc>
-  </programme>
-  <programme start="20261210100000 -0300" stop="20261210130000 -0300" channel="Vorterix.ar">
-    <title lang="es">Y qué?</title>
-    <desc lang="es">Con Guillermo Aquino.</desc>
-  </programme>
-  <programme start="20261210130000 -0300" stop="20261210150000 -0300" channel="Vorterix.ar">
-    <title lang="es">No se pudo (NSP)</title>
-    <desc lang="es">Con Juan Castro.</desc>
-  </programme>
-  <programme start="20261210150000 -0300" stop="20261210170000 -0300" channel="Vorterix.ar">
-    <title lang="es">Desde el respeto</title>
-    <desc lang="es">Con Germán Beder y Joaquín Cavanna.</desc>
-  </programme>
-  <programme start="20261210170000 -0300" stop="20261210190000 -0300" channel="Vorterix.ar">
-    <title lang="es">Esto no sucedió</title>
-    <desc lang="es">Con Tomás Pergolini.</desc>
-  </programme>
-  <programme start="20261210190000 -0300" stop="20261210210000 -0300" channel="Vorterix.ar">
-    <title lang="es">Paren la mano</title>
-    <desc lang="es">Con Luquitas Rodríguez y equipo.</desc>
-  </programme>
-  <programme start="20261210210000 -0300" stop="20261211000000 -0300" channel="Vorterix.ar">
-    <title lang="es">Música y Repeticiones Vorterix</title>
-    <desc lang="es">Selección musical y lo mejor de la programación.</desc>
-  </programme>
   <programme start="20261211000000 -0300" stop="20261211080000 -0300" channel="Vorterix.ar">
     <title lang="es">Música y Repeticiones Vorterix</title>
     <desc lang="es">Selección musical y lo mejor de la programación.</desc>
@@ -168,6 +136,38 @@
     <desc lang="es">Con Luquitas Rodríguez y equipo.</desc>
   </programme>
   <programme start="20261216210000 -0300" stop="20261217000000 -0300" channel="Vorterix.ar">
+    <title lang="es">Música y Repeticiones Vorterix</title>
+    <desc lang="es">Selección musical y lo mejor de la programación.</desc>
+  </programme>
+  <programme start="20261217000000 -0300" stop="20261217080000 -0300" channel="Vorterix.ar">
+    <title lang="es">Música y Repeticiones Vorterix</title>
+    <desc lang="es">Selección musical y lo mejor de la programación.</desc>
+  </programme>
+  <programme start="20261217080000 -0300" stop="20261217100000 -0300" channel="Vorterix.ar">
+    <title lang="es">No preguntes por Rusia</title>
+    <desc lang="es">Con Mario Pergolini, Nacho Corral, Gabriel Silveira y Dany Jiménez.</desc>
+  </programme>
+  <programme start="20261217100000 -0300" stop="20261217130000 -0300" channel="Vorterix.ar">
+    <title lang="es">Y qué?</title>
+    <desc lang="es">Con Guillermo Aquino.</desc>
+  </programme>
+  <programme start="20261217130000 -0300" stop="20261217150000 -0300" channel="Vorterix.ar">
+    <title lang="es">No se pudo (NSP)</title>
+    <desc lang="es">Con Juan Castro.</desc>
+  </programme>
+  <programme start="20261217150000 -0300" stop="20261217170000 -0300" channel="Vorterix.ar">
+    <title lang="es">Desde el respeto</title>
+    <desc lang="es">Con Germán Beder y Joaquín Cavanna.</desc>
+  </programme>
+  <programme start="20261217170000 -0300" stop="20261217190000 -0300" channel="Vorterix.ar">
+    <title lang="es">Esto no sucedió</title>
+    <desc lang="es">Con Tomás Pergolini.</desc>
+  </programme>
+  <programme start="20261217190000 -0300" stop="20261217210000 -0300" channel="Vorterix.ar">
+    <title lang="es">Paren la mano</title>
+    <desc lang="es">Con Luquitas Rodríguez y equipo.</desc>
+  </programme>
+  <programme start="20261217210000 -0300" stop="20261218000000 -0300" channel="Vorterix.ar">
     <title lang="es">Música y Repeticiones Vorterix</title>
     <desc lang="es">Selección musical y lo mejor de la programación.</desc>
   </programme>
