@@ -3,10 +3,6 @@
   <channel id="Vorterix.ar">
     <display-name lang="es">Vorterix</display-name>
   </channel>
-  <programme start="20261219000000 -0300" stop="20261220000000 -0300" channel="Vorterix.ar">
-    <title lang="es">Programación Fin de Semana Vorterix</title>
-    <desc lang="es">Música, especiales y repeticiones de la semana.</desc>
-  </programme>
   <programme start="20261220000000 -0300" stop="20261221000000 -0300" channel="Vorterix.ar">
     <title lang="es">Programación Fin de Semana Vorterix</title>
     <desc lang="es">Música, especiales y repeticiones de la semana.</desc>
@@ -170,5 +166,9 @@
   <programme start="20261225210000 -0300" stop="20261226000000 -0300" channel="Vorterix.ar">
     <title lang="es">Música y Repeticiones Vorterix</title>
     <desc lang="es">Selección musical y lo mejor de la programación.</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261227000000 -0300" channel="Vorterix.ar">
+    <title lang="es">Programación Fin de Semana Vorterix</title>
+    <desc lang="es">Música, especiales y repeticiones de la semana.</desc>
   </programme>
 </tv>
